@@ -1,0 +1,17 @@
+commit 1f6745396268622deb6d4418d6e1473a1518b4de
+Author: Peter Ayansiji <poa9@njit.edu>
+Date:   Mon Feb 16 20:37:57 2026 +0000
+
+    Add notes file
+
+commit aae399a3c3c97109d767793459f1abf16d3151f9
+Author: Peter Ayansiji <poa9@njit.edu>
+Date:   Mon Feb 16 19:15:57 2026 +0000
+
+    Modified os-release file
+
+commit b49b94db14c84b78c9f6566d45314cf99739880b
+Author: Peter Ayansiji <poa9@njit.edu>
+Date:   Mon Feb 16 18:41:08 2026 +0000
+
+    Initial commit
